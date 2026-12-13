@@ -5,7 +5,6 @@ An interactive Streamlit app that answers two operational questions a hospital C
 1. **Who comes back within 30 days?** Which demographics, admission types, diagnoses, and length-of-stay patterns are most associated with unplanned readmission?
 2. **What is a discharge delay worth?** If we cut the gap between "clinically ready" and "actually left" by X%, how many beds do we free and how many over-capacity days do we avoid?
 
-**Live demo:** `<add your Streamlit Community Cloud link here>`
 
 ## Stack
 | Layer | Tool |
@@ -36,7 +35,7 @@ pip install -r requirements.txt
 streamlit run app.py        # data is generated automatically on first launch (~5 s)
 pytest -q                   # optional
 ```
-Deploy free on [Streamlit Community Cloud](https://streamlit.io/cloud): push to GitHub → "New app" → pick `app.py`.
+
 
 ## Methodology 
 - **Readmission definition** (CMS-style): next admission ≤ 30 days after discharge and *non-elective*. Index stays exclude in-hospital deaths, AMA discharges, and discharges in the last 30 days of data (right-censoring).
